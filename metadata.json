@@ -1,0 +1,6 @@
+{
+  "name": "Technical Awareness",
+  "description": "Digital marketing academy and consultancy teaching SEO, Google Ads, Facebook Ads, marketing funnels, and analytics with automated consultation booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
