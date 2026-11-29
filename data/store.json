@@ -1,0 +1,31 @@
+{
+  "leads": [],
+  "bookings": [
+    {
+      "id": "seed-1",
+      "bookingRef": "TA-1042",
+      "name": "Elena Rostova",
+      "email": "elena@vervedental.example",
+      "serviceSlug": "seo",
+      "serviceTitle": "SEO Mastery & Organic Search",
+      "date": "2026-11-30",
+      "timeSlot": "12:00 PM",
+      "timezone": "America/New_York",
+      "notes": "Site architecture review",
+      "createdAt": "2026-11-28T15:06:43.786Z"
+    },
+    {
+      "id": "seed-2",
+      "bookingRef": "TA-1043",
+      "name": "Marcus Vance",
+      "email": "marcus@atlashvac.example",
+      "serviceSlug": "google-ads",
+      "serviceTitle": "Google Ads Engineering",
+      "date": "2026-12-01",
+      "timeSlot": "02:00 PM",
+      "timezone": "America/New_York",
+      "notes": "Search campaign budget split",
+      "createdAt": "2026-11-28T15:06:43.786Z"
+    }
+  ]
+}

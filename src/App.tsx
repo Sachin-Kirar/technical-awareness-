@@ -3,6 +3,7 @@ import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { HomePage } from './components/HomePage';
 import { ServiceLandingPage } from './components/ServiceLandingPage';
+import { PrivacyPolicyPage } from './components/PrivacyPolicyPage';
 import { getServiceBySlug } from './data/services';
 
 export default function App() {
@@ -40,24 +41,29 @@ export default function App() {
     }
   }, []);
 
-  // Resolve dedicated service landing page route: /services/:slug
+  // Resolve dedicated service landing page route: /services/:slug or /privacy-policy
   const serviceMatch = /^\/services\/([a-z0-9-]+)\/?$/.exec(currentPath);
   const activeService = serviceMatch ? getServiceBySlug(serviceMatch[1]) : undefined;
+  const isPrivacyPolicy = /^\/privacy-policy\/?$/i.test(currentPath);
 
   useEffect(() => {
-    if (activeService) {
+    if (isPrivacyPolicy) {
+      document.title = 'Privacy Policy — Technical Awareness';
+    } else if (activeService) {
       document.title = `${activeService.shortName} — Technical Awareness`;
     } else {
       document.title = 'Technical Awareness — SEO, Paid Ads & Marketing Funnel Academy';
     }
-  }, [activeService]);
+  }, [activeService, isPrivacyPolicy]);
 
   return (
-    <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900">
+    <div className="min-h-screen flex flex-col bg-[#F4F8FE] text-[#0B2545]">
       <Header currentPath={currentPath} onNavigate={navigate} />
 
       <main className="flex-1">
-        {activeService ? (
+        {isPrivacyPolicy ? (
+          <PrivacyPolicyPage onNavigate={navigate} />
+        ) : activeService ? (
           <ServiceLandingPage
             service={activeService}
             onNavigate={navigate}

@@ -125,6 +125,20 @@ export function Header({ currentPath, onNavigate }: HeaderProps) {
             >
               Request Growth Playbook
             </a>
+            <a
+              href="/privacy-policy"
+              onClick={(e) => {
+                e.preventDefault();
+                handleLinkClick('/privacy-policy');
+              }}
+              className={`block px-3 py-2.5 rounded-md text-sm font-medium min-h-[44px] flex items-center ${
+                currentPath === '/privacy-policy'
+                  ? 'bg-[#1B4785] text-white font-semibold'
+                  : 'text-[#DCE9FA] hover:bg-[#163D73]'
+              }`}
+            >
+              Privacy Policy
+            </a>
             <button
               type="button"
               onClick={() =>

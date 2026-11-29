@@ -87,13 +87,38 @@ export function Footer({ onNavigate }: FooterProps) {
                   Student &amp; Client Outcomes
                 </a>
               </li>
+              <li>
+                <a
+                  href="/privacy-policy"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigate('/privacy-policy');
+                  }}
+                  className="text-[#AFC8EA] hover:text-white transition-colors duration-150"
+                >
+                  Privacy Policy
+                </a>
+              </li>
             </ul>
           </div>
         </div>
 
         <div className="mt-12 pt-8 border-t border-[#1A3E72] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#93B4E0]">
           <span>© {new Date().getFullYear()} Technical Awareness. All rights reserved.</span>
-          <span>SEO · Google Ads · Facebook Ads · Marketing Funnels · Analytics</span>
+          <div className="flex flex-wrap items-center gap-4">
+            <a
+              href="/privacy-policy"
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate('/privacy-policy');
+              }}
+              className="text-[#CFE0F5] hover:text-white underline underline-offset-4 transition-colors"
+            >
+              Privacy Policy
+            </a>
+            <span aria-hidden="true">·</span>
+            <span>SEO · Google Ads · Facebook Ads · Marketing Funnels · Analytics</span>
+          </div>
         </div>
       </div>
     </footer>
